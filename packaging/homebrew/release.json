@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "ready": true,
   "version": "26.1120.50957",
-  "revision": 7,
-  "sourceInputSha256": "527bf133151b0d344fd8bb8c4f2d29f9edf078c011440be79116c04d56b5f8bd",
+  "revision": 8,
+  "sourceInputSha256": "f4e9a0870d472415bb34c64140f8ca9a5027269050e185a0ba3b4d68b94b9ce8",
   "source": {
-    "commit": "2f6ad7a20d780730d403bf2ffade630e805b199b",
-    "url": "https://github.com/bruglet/chatgpt-desktop-linux/archive/2f6ad7a20d780730d403bf2ffade630e805b199b.tar.gz",
-    "sha256": "a019d9ea4af6a945f4d17bfc5bafd2ec5815330649b030c21e8efb75b5adfb83"
+    "commit": "58397fbbb1708d919ad6c58b4469bd4be8c01ba1",
+    "url": "https://github.com/bruglet/chatgpt-desktop-linux/archive/58397fbbb1708d919ad6c58b4469bd4be8c01ba1.tar.gz",
+    "sha256": "38752e5afe8165477aac23037380de749ca8c68daa7bc2c60ac908c9845ad0b0"
   },
   "campaign": {
     "repository": "https://persistent.oaistatic.com/codex-app-prod/linux/deb",
@@ -92,10 +92,10 @@
     }
   },
   "payload": {
-    "tag": "homebrew-26.1120.50957-7-2f6ad7a20d780730d403bf2ffade630e805b199b",
+    "tag": "homebrew-26.1120.50957-8-58397fbbb1708d919ad6c58b4469bd4be8c01ba1",
     "sha256": {
-      "amd64": "50d643c5775a8241fed30ee1263d47c749d0b900564c146150c507adef886234",
-      "arm64": "822a76239c49a977e8a610ea6c20393de7f92388c4c071d24cf0292515c2b391"
+      "amd64": "ba2fcfa053db355ee31bb16014d4b3bb8a4f28683b632c9daa5fc180f7e7f308",
+      "arm64": "16b1c7f374f60442bb6691c124d588d3cb956a026f7bf45281f20da219952108"
     }
   }
 }

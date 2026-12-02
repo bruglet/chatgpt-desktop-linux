@@ -2,6 +2,7 @@
 
 const PATCH_MARKER = "codex-linux-global-dictation-v3";
 const { webviewAssetPatch } = require("../../scripts/patches/descriptor.js");
+const { applyHyprlandOverlayPatch } = require("./hyprland-overlay.js");
 const {
   insertBeforeRegistration,
   installPortalBackend,
@@ -180,7 +181,7 @@ function applyLinuxGlobalDictationMainProcessPatch(source) {
 
     replace(
       new RegExp(
-        `function (${IDENT})\\((${IDENT})\\)\\{(?=if\\(${platformIs("win32")}&&${IDENT}\\(\\2\\)\\)return[\\s\\S]{0,220}?;let ${IDENT}=${IDENT}\\(\\2,process\\.platform,\\{allowUnmodified:!0\\}\\))`,
+        `function (${IDENT})\\((${IDENT})\\)\\{(?=[\\s\\S]{0,160}?if\\(${platformIs("win32")}&&${IDENT}\\(\\2\\)\\)return[\\s\\S]{0,220}?;let ${IDENT}=${IDENT}\\(\\2,process\\.platform,\\{allowUnmodified:!0\\}\\))`,
         "u",
       ),
       (_original, functionName, accelerator) =>
@@ -252,6 +253,13 @@ const descriptors = [
     phase: "main-bundle",
     order: 145,
     apply: applyLinuxGlobalDictationMainProcessPatch,
+  },
+  {
+    id: "linux-global-dictation-hyprland-overlay",
+    phase: "main-bundle",
+    order: 146,
+    enforceWhenEnabled: false,
+    apply: applyHyprlandOverlayPatch,
   },
   webviewAssetPatch({
     id: "linux-global-dictation-settings",

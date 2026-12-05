@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
   "ready": true,
-  "version": "26.1123.101703",
+  "version": "26.1201.41126",
   "revision": 1,
-  "sourceInputSha256": "78c4a81c33b461cddd24a4a61be7ac69ed116a10ac1c450317b71c1855f35e58",
+  "sourceInputSha256": "c4461bd5715e36dba249015dea98fe302b06177060b4653bcaa6d92c48be657d",
   "source": {
-    "commit": "3fbf893855a8763ea24bb88abebe3a93fe5f340e",
-    "url": "https://github.com/bruglet/chatgpt-desktop-linux/archive/3fbf893855a8763ea24bb88abebe3a93fe5f340e.tar.gz",
-    "sha256": "63b20bd18ec14240b8308ff8f42ac6483968a7ce61c266097229d72b6ce40ea2"
+    "commit": "75438a7758c67aa3093be5ff0bac854f3cf395ea",
+    "url": "https://github.com/bruglet/chatgpt-desktop-linux/archive/75438a7758c67aa3093be5ff0bac854f3cf395ea.tar.gz",
+    "sha256": "672d94ea8ed3d0c007a2a3e3cb16188508832590148e051040c943cf87292eb6"
   },
   "campaign": {
     "repository": "https://persistent.oaistatic.com/codex-app-prod/linux/deb",
-    "version": "26.1123.101703",
+    "version": "26.1201.41126",
     "packages": {
       "amd64": {
         "architecture": "amd64",
-        "version": "26.1123.101703",
-        "repositoryPath": "pool/main/c/chatgpt/chatgpt_26.1123.101703_amd64.deb",
-        "sha256": "96e9fe1a07d7d818fba7fd01645a5ff8ec4a9bc717cb72028cdf586d98ffa731",
-        "size": 498634994
+        "version": "26.1201.41126",
+        "repositoryPath": "pool/main/c/chatgpt/chatgpt_26.1201.41126_amd64.deb",
+        "sha256": "d36ae731696996058332c2b03961c19e752e5c33015d425b8068c25f87695aa6",
+        "size": 492303866
       },
       "arm64": {
         "architecture": "arm64",
-        "version": "26.1123.101703",
-        "repositoryPath": "pool/main/c/chatgpt/chatgpt_26.1123.101703_arm64.deb",
-        "sha256": "96eadb1c3b3eb2265849c71dd1b95eaa482103b3940ff8a1250fa8eac8986391",
-        "size": 484015362
+        "version": "26.1201.41126",
+        "repositoryPath": "pool/main/c/chatgpt/chatgpt_26.1201.41126_arm64.deb",
+        "sha256": "d7bb5810b4f79c50b9cb6af1e7841ab6b202ea8593f80f02e103d68a86604c5b",
+        "size": 480064482
       }
     },
-    "releaseId": "855f686197bb127f2ed9aa24867e3aecb27671728ccf986ad4c4b1e3e8921d75"
+    "releaseId": "7862a5b8d20e7d46af4c2f4b40d289cc643d9a20db69c5e7e579a1398381887b"
   },
   "features": {
     "enabled": [
@@ -83,19 +83,19 @@
   },
   "packages": {
     "amd64": {
-      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/rpm/x86_64/chatgpt-26.1123.101703-1.x86_64.rpm",
-      "sha256": "7a8d1ca31fc074d6921cc0839158f687df4bfac74d5f20bfaeb82824c92249fc"
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/rpm/x86_64/chatgpt-26.1201.41126-1.x86_64.rpm",
+      "sha256": "c595e364a559ae872b78535a4f38bd88beea9295034dc12ebe6dc422b847281a"
     },
     "arm64": {
-      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/rpm/aarch64/chatgpt-26.1123.101703-1.aarch64.rpm",
-      "sha256": "21225de88f2ceb62344ff8c165dd5885229ce906426b211e5fcb22476c18c8a8"
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/rpm/aarch64/chatgpt-26.1201.41126-1.aarch64.rpm",
+      "sha256": "4ad2fa72932fa4f846aa3e7684e39d33957da471296981e895975952c26528ed"
     }
   },
   "payload": {
-    "tag": "homebrew-26.1123.101703-1-3fbf893855a8763ea24bb88abebe3a93fe5f340e",
+    "tag": "homebrew-26.1201.41126-1-75438a7758c67aa3093be5ff0bac854f3cf395ea",
     "sha256": {
-      "amd64": "98ff67d6760fb6e41b32ca4af9f97443885ccc3f3a63b31a7b2e66d95833e21d",
-      "arm64": "03f54aeb1ab365586ef5dbb13989e31922fe94a5a0662edc8973e2448fef7c27"
+      "amd64": "015e1ad59b289f26f0f0e83d5027a64179764b915604a580f7d118ba6c2d2ba3",
+      "arm64": "ab0df5822ce3927eb92a962c453b191872eeadb5ccd02fc91ae000d69793986c"
     }
   }
 }

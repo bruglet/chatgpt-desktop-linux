@@ -3,11 +3,11 @@ cask "chatgpt-community" do
   arch arm: "arm64", intel: "amd64"
   os linux: "linux"
 
-  version "26.1209.32027,1"
-  sha256 arm64_linux:  "40470df4e4b82ce0b411132174d8c9c458d211c0510a10dd613fbaafbba65968",
-         x86_64_linux: "3294f6494efffb4eaf6b13237f2bec1c10a966bb8d399a9fd857fdc64404b700"
+  version "26.1209.41427,1"
+  sha256 arm64_linux:  "4b2b2da04c7555133aacfef4cb0691234f3dc4f96e490aa1c17efbe9ccf88553",
+         x86_64_linux: "cfb62973a38929e45dcc46ba1379ff974cf945e4d9f8faab7e509a8f80c30bc9"
 
-  url "https://github.com/bruglet/chatgpt-desktop-linux/releases/download/homebrew-26.1209.32027-1-08f99de55eafabd53fcbb2b54b5c58272daca961/chatgpt-community-linux-#{arch}.tar.gz"
+  url "https://github.com/bruglet/chatgpt-desktop-linux/releases/download/homebrew-26.1209.41427-1-e19771830921a8615c89ebcc3ff055cbad4a0bfa/chatgpt-community-linux-#{arch}.tar.gz"
   name "ChatGPT Community"
   desc "ChatGPT with community Linux features"
   homepage "https://github.com/bruglet/chatgpt-desktop-linux"
